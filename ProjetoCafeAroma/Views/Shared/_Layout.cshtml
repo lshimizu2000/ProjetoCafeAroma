@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> @ViewData["Title"] - Café Aroma </title> <!-- Bootstrap padrão do projeto -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" /> <!-- CSS personalizado -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <!-- Cabeçalho e menu principal -->
+    <header class="cabecalho-site"> 
+        <div class="container menu-container"> 
+            <a 
+                asp-controller="Home" 
+                asp-action="Index" class="logo"
+            > 
+            Café Aroma 
+            </a> 
+            <nav> 
+                <ul class="menu"> 
+                    <li> 
+                        <a 
+                            asp-controller="Home" 
+                            asp-action="Index"
+                        >
+                        Início 
+                        </a> 
+                    </li> 
+                    <li> 
+                        <a 
+                            asp-controller="Produtos" 
+                            asp-action="Index"
+                        > Cardápio 
+                        </a> 
+                    </li> 
+                    <li> 
+                        <a 
+                            asp-controller="Home" 
+                            asp-action="Sobre"
+                        > 
+                        Sobre 
+                        </a> 
+                    </li> 
+                    <li> 
+                        <a 
+                            asp-controller="Home" 
+                            asp-action="Contato"
+                        > 
+                        Contato 
+                        </a> 
+                    </li> 
+                </ul> 
+            </nav> 
+        </div> 
+    </header> <!-- O conteúdo de cada View será inserido aqui -->
+    <main class="container conteudo-principal"> @RenderBody() </main> <!-- Rodapé compartilhado -->
+    <footer class="rodape"> <div class="container"> <p> &copy; 2026 Café Aroma — Projeto desenvolvido com ASP.NET Core MVC. </p> </div> </footer>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"> </script> @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

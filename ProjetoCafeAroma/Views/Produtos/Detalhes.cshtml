@@ -1,0 +1,36 @@
+﻿@model ProjetoCafeAroma.Models.Produto
+@{
+    ViewData["Title"] = "Detalhes";
+}
+
+<section class="detalhes-produto">
+    <div class="detalhes-imagem"> 
+        <img src="~/images/@Model.Imagem" alt="@Model.Nome" /> 
+            </div> <div class="detalhes-conteudo">
+            <span class="produto-categoria"> 
+                @Model.Categoria 
+            </span> 
+                <h1>@Model.Nome</h1> 
+        <p class="descricao-detalhes"> 
+            @Model.Descricao 
+        </p> 
+        <p class="preco-detalhes"> 
+                @Model.ObterPrecoFormatado() 
+        </p> 
+            @if (Model.Disponivel) {
+            <p class="produto-disponivel"> Este produto está disponível. </p>
+            } 
+            else
+            {
+
+                <p class="produto-indisponivel"> Este produto está temporariamente indisponível. </p>
+            }
+            <a 
+               asp-controller="Produtos" 
+               asp-action="Index" 
+               class="botao-secundario"
+               > 
+        Voltar ao cardápio 
+            </a>
+    </div>
+</section>

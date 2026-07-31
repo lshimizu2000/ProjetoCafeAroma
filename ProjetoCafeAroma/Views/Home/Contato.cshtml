@@ -1,0 +1,28 @@
+﻿@model ProjetoCafeAroma.Models.InformacaoContato
+@{
+    ViewData["Title"] = "Contato";
+}
+
+<section class="cabecalho-pagina"> 
+    <span class="texto-destaque"> Fale conosco </span> 
+    <h1>Contato</h1> 
+    <p> Entre em contato ou visite nossa cafeteria. </p> 
+</section>
+<section class="informacoes-contato"> 
+    <article class="contato-card"> 
+        <h2>Endereço</h2> 
+        <p>@Model.Endereco</p> 
+    </article> 
+    <article class="contato-card"> 
+        <h2>Telefone</h2> 
+        <p>@Model.Telefone</p> 
+    </article> 
+    <article class="contato-card"> 
+        <h2>E-mail</h2> 
+        <p>@Model.Email</p> 
+    </article> 
+    <article class="contato-card"> 
+        <h2>Funcionamento</h2> 
+        <p>@Model.HorarioFuncionamento</p> 
+    </article> 
+</section>

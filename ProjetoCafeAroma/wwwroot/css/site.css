@@ -1,0 +1,404 @@
+/* Configuração geral */
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #f8f4ef;
+    color: #382b25;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+/* Cabeçalho */
+
+.cabecalho-site {
+    background-color: #3d2b24;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+}
+
+.menu-container {
+    min-height: 78px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+    .logo:hover {
+        color: #e7c9a9;
+    }
+
+.menu {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+    .menu a {
+        color: #ffffff;
+        font-weight: 600;
+        transition: 0.2s;
+    }
+
+        .menu a:hover {
+            color: #e7c9a9;
+        }
+/* Conteúdo principal */
+
+.conteudo-principal {
+    min-height: calc(100vh - 160px);
+}
+/* Banner inicial */
+
+.banner-principal {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    padding: 70px;
+    border-radius: 24px;
+    color: #ffffff;
+    background: linear-gradient( 90deg, rgba(42, 27, 21, 0.92), rgba(42, 27, 21, 0.35) ), url("../images/banner-cafe.png") center/cover;
+}
+
+.banner-conteudo {
+    max-width: 620px;
+}
+
+.texto-destaque {
+    display: inline-block;
+    color: #e7c9a9;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.banner-principal h1 {
+    margin: 15px 0;
+    font-family: Georgia, serif;
+    font-size: 3.5rem;
+}
+
+.banner-principal p {
+    margin-bottom: 30px;
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+/* Botões */
+
+.botao-principal, .botao-secundario, .botao-detalhes {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.botao-principal {
+    background-color: #e7c9a9;
+    color: #382b25;
+}
+
+    .botao-principal:hover {
+        color: #382b25;
+        transform: translateY(-2px);
+    }
+
+.botao-secundario {
+    background-color: #3d2b24;
+    color: #ffffff;
+}
+
+    .botao-secundario:hover {
+        background-color: #5a4035;
+        color: #ffffff;
+    }
+
+.botao-detalhes {
+    width: 100%;
+    background-color: #754d3c;
+    color: #ffffff;
+    text-align: center;
+}
+
+    .botao-detalhes:hover {
+        background-color: #54362b;
+        color: #ffffff;
+    }
+/* Vantagens */
+
+.vantagens {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 65px 0;
+}
+
+.vantagem {
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(70, 45, 34, 0.08);
+}
+
+    .vantagem h2 {
+        font-family: Georgia, serif;
+        font-size: 1.4rem;
+    }
+/* Chamada do cardápio */
+
+.chamada-cardapio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 70px;
+    padding: 40px;
+    background-color: #ead9c8;
+    border-radius: 18px;
+}
+
+    .chamada-cardapio h2 {
+        font-family: Georgia, serif;
+    }
+/* Cabeçalho interno */
+
+.cabecalho-pagina {
+    padding: 70px 20px 45px;
+    text-align: center;
+}
+
+    .cabecalho-pagina h1 {
+        margin: 10px 0;
+        font-family: Georgia, serif;
+        font-size: 2.8rem;
+    }
+/* Cards de produtos */
+
+.grade-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    padding-bottom: 70px;
+}
+
+.card-produto {
+    overflow: hidden;
+    background-color: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(70, 45, 34, 0.1);
+    transition: 0.2s;
+}
+
+.card-produto:hover {
+        transform: translateY(-5px);
+    }
+
+.produto-imagem {
+    height: 160px;
+    background-color: #ece4dc;
+}
+
+.produto-imagem img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display:block;
+    }
+
+.produto-conteudo {
+    padding: 24px;
+}
+
+.produto-categoria {
+    color: #9a624b;
+    font-size: 0.82rem;
+    font-weight: bold;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+.produto-conteudo h2 {
+    margin: 9px 0;
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+}
+
+.produto-descricao {
+    min-height: 48px;
+    color: #6d615b;
+}
+
+.produto-preco {
+    margin: 15px 0 5px;
+    color: #54362b;
+    font-size: 1.55rem;
+    font-weight: bold;
+}
+
+.produto-disponivel {
+    color: #37764b;
+    font-size: 0.92rem;
+}
+
+.produto-indisponivel {
+    color: #a33b3b;
+    font-size: 0.92rem;
+}
+/* Detalhes */
+
+.detalhes-produto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    margin: 65px 0;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+
+.detalhes-imagem img {
+    width: 70%;
+    height: 530px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin:4px 65px 0px ;
+}
+
+.detalhes-conteudo h1 {
+    margin: 10px 0 20px;
+    font-family: Georgia, serif;
+}
+
+.descricao-detalhes {
+    color: #6d615b;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.preco-detalhes {
+    color: #54362b;
+    font-size: 2rem;
+    font-weight: bold;
+}
+/* Página sobre */
+
+.sobre-cafeteria {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    margin: 65px 0;
+}
+
+.sobre-imagem img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.sobre-conteudo h1 {
+    margin: 10px 0 20px;
+    font-family: Georgia, serif;
+}
+
+.sobre-conteudo p {
+    color: #625650;
+    line-height: 1.8;
+}
+/* Contato */
+
+.informacoes-contato {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding-bottom: 70px;
+}
+
+.contato-card {
+    padding: 30px;
+    background-color: #ffffff;
+    border-left: 5px solid #9a624b;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(70, 45, 34, 0.08);
+}
+
+    .contato-card h2 {
+        font-family: Georgia, serif;
+        font-size: 1.35rem;
+    }
+/* Rodapé */
+
+.rodape {
+    padding: 25px 0;
+    background-color: #3d2b24;
+    color: #ffffff;
+    text-align: center;
+}
+
+    .rodape p {
+        margin: 0;
+    }
+/* Responsividade */
+
+@media (max-width: 768px) {
+    .menu-container {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 0;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .banner-principal {
+        min-height: 430px;
+        padding: 40px 25px;
+    }
+
+        .banner-principal h1 {
+            font-size: 2.5rem;
+        }
+
+    .vantagens {
+        grid-template-columns: 1fr;
+    }
+
+    .chamada-cardapio {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .detalhes-produto, .sobre-cafeteria {
+        grid-template-columns: 1fr;
+    }
+
+    .informacoes-contato {
+        grid-template-columns: 1fr;
+    }
+
+    .detalhes-imagem img, .sobre-imagem img {
+        height: 320px;
+    }
+}

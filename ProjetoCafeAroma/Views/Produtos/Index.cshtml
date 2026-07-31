@@ -1,0 +1,43 @@
+﻿@model List<ProjetoCafeAroma.Models.Produto>
+@{
+    ViewData["Title"] = "Cardápio";
+}
+<!-- Cabeçalho da página --> 
+
+<section class="cabecalho-pagina"> 
+    <span class="texto-destaque">Nosso cardápio</span> 
+    <h1>Produtos preparados com carinho</h1> 
+    <p> Escolha entre cafés, bebidas e acompanhamentos. </p> 
+</section> <!-- Lista de produtos --> 
+<section class="grade-produtos">
+@foreach (var produto in Model)
+{
+        <article class="card-produto">
+            <div class="produto-imagem"> 
+                <img src="~/images/@produto.Imagem" alt="@produto.Nome" /> 
+            </div> 
+            <div class="produto-conteudo">
+                <span class="produto-categoria"> 
+                    @produto.Categoria 
+                </span> 
+                <h2>@produto.Nome</h2> 
+                <p class="produto-descricao"> @produto.Descricao </p> 
+                <p class="produto-preco"> @produto.ObterPrecoFormatado() </p> 
+                @if (produto.Disponivel) {
+                <p class="produto-disponivel"> Produto disponível </p>
+                } else
+                {
+
+                <p class="produto-indisponivel"> Temporariamente indisponível </p>
+                 }
+                <a 
+                asp-controller="Produtos" 
+                asp-action="Detalhes" 
+                asp-route-id="@produto.Id" 
+                class="botao-detalhes"
+                > Ver detalhes 
+                </a>
+            </div>
+        </article>
+}
+</section>

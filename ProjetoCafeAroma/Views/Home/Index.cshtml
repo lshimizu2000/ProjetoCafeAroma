@@ -1,0 +1,54 @@
+﻿@{ ViewData["Title"] = "Início"; } 
+<!-- Seção principal da página --> 
+<section class="banner-principal"> 
+    <div class="banner-conteudo"> 
+        <span class="texto-destaque"> 
+            Café, sabor e bons momentos 
+        </span> 
+        <h1>Bem-vindo ao Café Aroma</h1> 
+        <p> 
+            Um espaço acolhedor para tomar um bom café, estudar, trabalhar ou encontrar pessoas especiais. 
+        </p> 
+        <a 
+            asp-controller="Produtos" 
+            asp-action="Index" 
+            class="botao-principal" 
+        > 
+        Conhecer o cardápio 
+        </a> 
+    </div> 
+</section> 
+
+<!-- Seção com informações --> 
+<section class="vantagens"> 
+    <article class="vantagem"> 
+        <h2>Cafés selecionados</h2> 
+        <p> 
+            Trabalhamos com grãos especiais e preparo cuidadoso. 
+        </p> 
+    </article> 
+    <article class="vantagem"> 
+        <h2>Ambiente acolhedor</h2> 
+        <p> 
+            Um espaço confortável para diferentes momentos. 
+        </p> 
+    </article> 
+    
+    <article class="vantagem"> 
+        <h2>Produtos frescos</h2> 
+        <p> Bebidas e acompanhamentos preparados diariamente. </p> 
+    </article> 
+</section> 
+<section class="chamada-cardapio"> 
+    <div> 
+        <h2>Conheça nosso cardápio</h2> 
+        <p> Cafés, bebidas, salgados e acompanhamentos para deixar seu dia ainda melhor. </p> 
+    </div> 
+    <a 
+        asp-controller="Produtos" 
+        asp-action="Index" 
+        class="botao-secundario" 
+    > 
+    Ver produtos 
+    </a> 
+</section>
